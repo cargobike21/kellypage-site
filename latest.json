@@ -1,11 +1,11 @@
 {
-  "version": "0.4.42",
-  "date": "4 November 2026",
-  "size": "2.8 MB",
-  "sha256": "ac718cbaaf7be606354e6cedcfc2d2c22a628ad9ec646b2519a855480094ed72",
+  "version": "0.4.45",
+  "date": "6 December 2026",
+  "size": "2.9 MB",
+  "sha256": "fd6b49faf191afc3ee78a3cb40479943a469c316287673c34761a91b581e2a4f",
   "files": {
-    "zip": "https://downloads.kellypage.app/KellyPage-0.4.42-2026-11-04-public.zip?v=ac718cba",
-    "manual": "https://downloads.kellypage.app/Kelly-Page-Manual-0.4.42-public.html"
+    "zip": "https://downloads.kellypage.app/KellyPage-0.4.45-2026-12-06-public.zip?v=fd6b49fa",
+    "manual": "https://downloads.kellypage.app/Kelly-Page-Manual-0.4.45-public.html"
   },
   "pi": {
     "version": "0.4.41",
@@ -14,5 +14,6 @@
     "image": "https://downloads.kellypage.app/kellypage-0.4.41-arm64-lite.img.xz?v=a66a24ab",
     "imager": "https://downloads.kellypage.app/kellypage-os-list.json"
   },
-  "build": "public build, no end date"
+  "build": "public build, no end date",
+  "notes": "Connect your own Motorola APX6000 over Bluetooth: one-time apx_bt_setup.py on the Kelly Pi, then a P25X administrator approves the radio ID."
 }
