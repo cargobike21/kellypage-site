@@ -1,11 +1,11 @@
 {
-  "version": "0.4.45",
-  "date": "6 December 2026",
-  "size": "2.9 MB",
-  "sha256": "fd6b49faf191afc3ee78a3cb40479943a469c316287673c34761a91b581e2a4f",
+  "version": "0.4.46",
+  "date": "9 December 2026",
+  "size": "3.0 MB",
+  "sha256": "cb4bf0e9401d1934c8371d0835e9eb339e7945bf33fcd32f80eb28a427b8a728",
   "files": {
-    "zip": "https://downloads.kellypage.app/KellyPage-0.4.45-2026-12-06-public.zip?v=fd6b49fa",
-    "manual": "https://downloads.kellypage.app/Kelly-Page-Manual-0.4.45-public.html"
+    "zip": "https://downloads.kellypage.app/KellyPage-0.4.46-2026-12-09-public.zip?v=cb4bf0e9",
+    "manual": "https://downloads.kellypage.app/Kelly-Page-Manual-0.4.46-public.html"
   },
   "pi": {
     "version": "0.4.41",
@@ -15,5 +15,5 @@
     "imager": "https://downloads.kellypage.app/kellypage-os-list.json"
   },
   "build": "public build, no end date",
-  "notes": "Connect your own Motorola APX6000 over Bluetooth: one-time apx_bt_setup.py on the Kelly Pi, then a P25X administrator approves the radio ID."
+  "notes": "Experimental Baofeng DM-32UV support: texts with receipts, status, presets, call alerts, GPS and Kelly data over the radio's USB-C port, for DM-32UVs running P25 data firmware that follows the P25X DM-32UV serial interface."
 }
